@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hey all, I'm Zidkok131 🌌
 
-<!--
-**Zidkok131/Zidkok131** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Runs on caffeine and curiosity. Software engineer.
 
-Here are some ideas to get you started:
+> Enjoy the process. Kotlin & Android · dogs 🌊
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** Zig, JavaScript & React, Python & PyTorch, Kotlin & Android, R
+
+### Right now
+
+- 🔨 Building a bot for personal use
+- 📚 Learning Swift and Lua
+- 🧪 Exploring Python
+
+### Beyond code
+
+- Into fermentation
+- Weekends are for side projects and long walks
+
+### Who am I
+
+- 📍 Based in Adelaide Australia
+- 💬 Ask me about type systems
+- 🗣️ Learning Croatian
+
+### Spoken languages
+
+- Speaks Thai
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
